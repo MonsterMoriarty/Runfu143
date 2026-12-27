@@ -1,0 +1,3 @@
+const fs=require('fs'),a=require('./imgs.json'),sharp=require('sharp'),s=fs.readFileSync('template.txt','utf8'),g=eval(s.split('const groups=')[1].split('const id=')[0].split(';\nconst id')[0].trim().split(';\r\nconst id')[0]),ids=[183,184,185,186,187,189,203,204,205,207,208,209,388,389,390,391,392,393,394,395,397,398,399,426,428,429,430,431,432,433];console.log(ids.join(','));(async()=>{let L=[];for(let [i,k] of ids.entries())L.push({input:await sharp('E:/小红书装修参考图库/'+a[k-1].p).resize(240,220,{fit:'contain'}).png().toBuffer(),left:i%6*240,top:Math.floor(i/6)*220});await sharp({create:{width:1440,height:Math.ceil(ids.length/6)*220,channels:3,background:'black'}}).composite(L).jpeg().toFile('qc.jpg')})()
+
+

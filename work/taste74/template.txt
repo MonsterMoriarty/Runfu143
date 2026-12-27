@@ -1,0 +1,48 @@
+<!doctype html><html lang=zh-CN><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>润府143 · 审美研究</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#f5f1e9;color:#302a24;font:16px/1.8 "Microsoft YaHei",sans-serif}header{background:#551f29;color:#fff4df;padding:46px 7vw}h1,h2,h3{font-family:Georgia,"Songti SC",SimSun,serif;line-height:1.35}h1{font-size:clamp(31px,4vw,64px);margin:15px 0}h2{font-size:29px;margin:12px 0}p{max-width:850px}small,b,a{color:#843c37}header small{color:#ecc8ad;letter-spacing:3px}nav{position:sticky;top:0;z-index:3;background:#f5f1e9ee;backdrop-filter:blur(15px);padding:10px 6vw;border-bottom:1px solid #d5ccbf}button,input{font:inherit;color:inherit;padding:7px 14px;background:transparent;border:1px solid #c6bbad;border-radius:5px;margin:3px;cursor:pointer}input{width:min(96%,570px);cursor:text}button:hover,button.on{background:#602632;color:white}main{width:86%;max-width:1500px;margin:auto;padding:25px 0 90px}article,details{padding:22px 0;border-bottom:1px solid #cdbfad}summary{cursor:pointer;font-weight:bold}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(225px,100%),1fr));gap:16px}figure{margin:0;cursor:zoom-in;font-size:14px}figure:hover{color:#963826}figure div{aspect-ratio:1;background:#e9e3d9;overflow:hidden}img{width:100%;height:100%;object-fit:contain;display:block}.r{transform:rotate(90deg)}pre{font:14px/1.8 inherit;font-family:inherit;font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere;background:#eae4d9;padding:18px}dialog{padding:0;width:96vw;height:95vh;border:0;background:#faf6f0;color:inherit}dialog::backdrop{background:#17100edd}aside{display:grid;grid-template-columns:65% 35%;height:100%}#photo{height:100%;min-height:0;background:#211c1b;display:grid;place-items:center;overflow:hidden;container-type:size}#photo .r{width:100cqh;height:100cqw}footer{padding:20px;overflow:auto}figcaption{padding:8px 0}textarea{width:100%;height:110px} @media(max-width:800px){aside{display:block}#photo{height:48vh}nav{padding:6px}button{font-size:14px;padding:6px}section{grid-template-columns:1fr 1fr}}
+</style><header><small>润府 143　 /　 住宅审美研究　 01</small><h1>走近以后，才看见的家</h1>74 篇笔记　·　762 张图片与视频抽帧　·　12 组对照</header>
+<nav><button onclick="tab(0)">对照研究</button><button onclick="tab(1)">全部笔记</button><button onclick="tab(2)">我的标记</button></nav>
+<main id="study"><h2>先看空间，再给风格起名</h2>
+<p>我的判断是，你可能喜欢家里有几处值得停下来的地方。人在门外能看到一块颜色，走近有木纹、织物或反光，再近一点能找到坐下读书、喝咖啡或看缸的位置。图里也有宁静明亮的一面，值得和暗调浓色保留在同一轮方案里。</p>
+<p><b>你已说过</b>　喜欢柚木、榆木、安波那树瘤木，深色和浅金树瘤都喜欢。喜欢浅橡色调，白橡木、白蜡木、深胡桃木和烟熏橡木不作默认推荐。深红等墙漆可以接受，具体用在哪里、铺多大仍开放。</p>
+<p><b>判断依据</b>　全组按原文件顺序看构图、局部和笔记。余杭有斯等重复案例合并理解。酒店、办公室、产品特写、剧照、AI 复刻与视频连续帧只用于研究局部做法。收藏不能证明喜欢图中每件东西。正文明确点名的材料与看图推测的颜色分开处理，照片不能定漆号。</p>
+<small>点任意图，可查看原图、完整笔记和相邻画面。G 编号仅用于本册，原目录与文件名在大图旁。</small><div id=rows></div>
+<h2>给润府留三条差别足够大的路线</h2>
+<p><b>一　白天的客厅，晚上的书房</b>　浅亚麻低沙发靠柚木大面，留窗光。转入书房，红褐实墙与深色桌相接，墨绿石壁炉边放低灯。用不同房间分别满足通透和包裹感。</p>
+<p><b>二　从玄关到咖啡柜都有颜色</b>　入口先见一面酒红，公共区延续暖木与砖红石材，灰绿座椅隔开两者。让红墙在白天也能完整看见，验证你是否愿意长期与浓色共处。</p>
+<p><b>三　让家具和藏品说话</b>　浅墙衬转角书架，树瘤木斗柜上留出缸景，选一把灰紫或钴蓝单椅。把花纹给织物、把亮红藏进柜门，用可替换的东西改变房间气氛。</p>
+<p>三条路线都可以沿用你确认的网页白模。先在相同视角、相同光线下换一种变量，再做昼夜对照。此处没有改动白模或锁定材料。</p></main>
+<main id=archive hidden><input id=query placeholder="搜索作者、空间、材质或 G003"><p id=count></p><div id=list></div></main>
+<main id=marks hidden><h2>我的标记</h2><p>点击图片可修改。标记仅尝试保存在本机当前浏览器中，建议复制下方文字发回对话。</p><textarea readonly id=out></textarea><section id=chosen></section></main>
+<dialog id=viewer><aside><div id=photo></div><footer><button onclick="viewer.close()">关闭</button><button onclick="show(cur-1)">← 上一张</button><button onclick="show(cur+1)">下一张 →</button><p id=meta></p><a id=orig target=_blank>单独打开原图</a><p id=insight></p><div id=opts></div><input id=memo placeholder="具体喜欢或介意哪里？" oninput="save()"><pre id=bodytext></pre></footer></aside></dialog>
+<script>
+const [notes,imgs,obs]=DATA;
+const groups=[
+['一面红墙，能有多大？','可接受已确认，偏爱程度待辨。衣帽间的红有两侧浅柜作边框，书房的红铺在桌后，卧室则把红褐延伸到窗边。尤其看第三张，如果把红椅换成米白，仍愿意保留整片墙吗？',3,'尽端酒红与镜面',64,'宽幅红褐与深桌',757,'红褐背景延伸到书桌'],
+['红色本身，还是表面遇光的变化？','床靠吸光，柜内反光，竖砖把高光切碎，红洞石会留下斜阳的明暗。假如只喜欢后两种，选漆时就要小心，一块平涂色板很难给出同样体验。',292,'柔和床靠',300,'亮红柜内',268,'细竖砖岛台',731,'红洞石吧台'],
+['木纹可以当画，也可以只做一次停顿','较强线索。看抽面如何在同一高度隔格出现，再看岛台如何用窄框收住连续花纹。小面积适合斗柜抽屉，整片适合低柜正面。两种都保留，不预设树瘤木只能点缀。',104,'书墙中段跳格',329,'入口悬柜',642,'整排门板与绿石',591,'木皮本身的明暗'],
+['木色深浅和房间亮度可以分开','柚木墙前的浅软座占据大块亮面。深色书房依靠侧窗、浅书脊和火光。若两个都喜欢，可以让木色保持温暖，改变采光和软装的明度。',319,'柚木与浅亚麻',401,'转角书架与窗座',544,'暗书房里的局部光'],
+['书房里，你想怎样待着？','这组能分出三种需求。展示书与唱片、放松阅读、长时间工作。书墙可以围着一个座位展开，也可以把显示器、白板和杂物收成一个完整工作面。',179,'唱片和书架',544,'躺椅面向室内',545,'工作侧',576,'图案背景与亮色椅'],
+['冷色值得占据多大位置？','绿石、银色金属、灰紫布料都能让棕木显得更暖。蓝黄组合则会先吸引视线。建议把最后一张保留为独立方向，不能从未提过蓝色推断排斥它。',107,'绿色石面',393,'皮椅旁的银色',361,'灰紫和灰绿',654,'蓝与芥黄'],
+['门框先替你裁出一幅画','走廊里只露一段红椅，走近才看清轮廓。还可以用蓝绿色凹位或一幅画完成类似效果。先从常经过的门口看，再决定需要刷整墙还是移动家具。',424,'远看局部',427,'进屋反看曲线',128,'蓝绿色尽头',203,'门中见红',205,'床头的画'],
+['壁炉可以有三种角色','横向火线让画和家具更突出，书架中央的火把人引向座位，独立三角体则从侧面就能被看见。如果最喜欢第三张，需要先画轮廓，再挑石材。',370,'低位火线',544,'书架中的炉口',599,'雕塑般的外轮廓'],
+['直线柜体和圆润家具怎样相遇','分瓣沙发、连续圆层板、圆角台面都把转折做得很具体。可以保留房间的直线，把曲线放到身体常接触的位置，尤其是扶手、桌沿和走道旁的柜端。',322,'弧形与方石几',497,'低座的分块',401,'层板绕过转角',186,'餐边柜的端部'],
+['图案可以留在哪一层？','从一块印花布到地毯、画和家具同时入镜，信息量相差很大。看完热闹的客厅，再看同篇工作角。也许你只需要一处能不断换藏品的地方。',724,'虎纹布',730,'红毯、绿椅与画',738,'同篇工作角',442,'实住夜景'],
+['容易被旧偏好漏掉的地方','顶面、地面、门内和镜后都可以有颜色或图案。若对浓墙犹豫，这四种方式能分别测试抬头、坐下、开柜和移动时的感受。',616,'绿色顶面',285,'低位蓝色',300,'开门见红',195,'滑镜借景'],
+['从收藏转回你家的日常','G669 的鱼缸靠在竖向木面前，一旁台面留空，画和缸上下相接。你的两个独立龟缸可借这种构图。原定柜深 350 mm、缸深 300 mm，过滤、检修和承重仍需另核。咖啡柜也可借同样的留空办法。',669,'缸景与柜面',655,'咖啡龛的横向空间',642,'绿石和花纹柜门']
+];
+
+const id=k=>'G'+String(k).padStart(3,'0'),src=k=>'../inputs/'+encodeURIComponent('小红书装修参考图库')+'/'+imgs[k-1].p.split('/').map(encodeURIComponent).join('/'),pic=k=>'<img loading="lazy" alt="'+id(k)+'" class="'+([656,658,660,661,662,663,664].includes(+k)?'r':'')+'" src="'+src(k)+'">',fig=(k,c='')=>'<figure onclick="show('+k+')"><div>'+pic(k)+'</div><figcaption><b>'+id(k)+'</b>　'+c+'</figcaption></figure>';
+let cur=1,m={},types=['整体喜欢','只取局部','不喜欢','取消'];
+try{m=JSON.parse(localStorage.rfTaste||'{}')}catch{}
+rows.innerHTML=groups.map(([title,t,...a],i)=>'<article><small>对照 / '+(i+1)+'</small><h2>'+title+'</h2><p>'+t+'</p><section>'+a.map((v,j)=>j%2?'':fig(v,a[j+1])).join('')+'</section></article>').join('');
+function tab(i){[study,archive,marks].forEach((x,j)=>{x.hidden=i!==j;document.querySelectorAll('nav button')[j].className=i===j?'on':''});if(i===1)search();if(i===2)refresh();scrollTo(0,0)}
+function search(){list.replaceChildren();let q=query.value.trim().toLowerCase();notes.forEach(({d,md,start,end},i)=>{let [sel,t]=obs[i].split('|'),num=/^g\d+$/.test(q)?Number(q.slice(1)):0;if(num?num<start||num>end:!(d+md+t).toLowerCase().includes(q))return;let el=document.createElement('details');el.innerHTML='<summary></summary><p></p><section></section><pre></pre>';el.children[0].textContent=id(start)+'–'+id(end)+'　'+d;el.children[1].textContent=t+'　重点图 '+sel.split(',').map(id).join(' / ');el.children[3].textContent=md;el.ontoggle=()=>{if(el.open&&!el.children[2].childElementCount)el.children[2].innerHTML=Array.from({length:end-start+1},(_,j)=>fig(j+start,imgs[j+start-1].p.split('/').pop())).join('')};list.append(el);if(q)el.open=true});count.textContent=list.childElementCount+' 篇　展开可看全组图片与《笔记信息.md》原文'}
+query.oninput=search;function refresh(){let keys=Object.keys(m);out.value=keys.map(k=>id(k)+' '+m[k].v+' '+m[k].t).join('\n');chosen.innerHTML=keys.map(k=>fig(k,m[k].v)).join('')}
+function save(v){if(v==='取消'){delete m[cur];memo.value=''}else m[cur]={v:v||m[cur]?.v||'备注',t:memo.value};try{localStorage.rfTaste=JSON.stringify(m)}catch{}optionsUI();if(!marks.hidden)refresh()}
+function optionsUI(){opts.replaceChildren();for(let v of types){let btn=document.createElement('button');btn.textContent=v;btn.onclick=()=>save(v);btn.className=m[cur]?.v===v?'on':'';opts.append(btn)}}
+function show(k){if(k<1||k>762)return;cur=k;let {n,p,w,h}=imgs[k-1];photo.innerHTML=pic(k);photo.firstChild.loading='eager';meta.textContent=id(k)+'　'+w+' × '+h+'　'+p;orig.href=src(k);bodytext.textContent=notes[n-1].md;insight.textContent='本篇观察　'+obs[n-1].split('|')[1];memo.value=m[k]?.t||'';optionsUI();viewer.showModal();viewer.scrollTop=0;document.querySelector('footer').scrollTop=0}
+document.onkeydown=e=>{if(viewer.open&&e.target!==memo){if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)}};tab(0)
+</script></html>
+

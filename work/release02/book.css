@@ -1,0 +1,36 @@
+@page{size:1440px 1000px;margin:0}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+:root{--paper:#f7f4ec;--ink:#223e34;--tan:#895830;--rule:#cfc9bb}html,body{padding:0;margin:0;background:#d8d8d2;color:var(--ink);font:18px/1.62 "Microsoft YaHei",sans-serif}
+article{height:1000px;width:1440px;background:var(--paper);position:relative;padding:48px 60px 58px;overflow:hidden;break-after:page}
+article:last-child{break-after:auto}header,footer,.sw{display:flex;justify-content:space-between;align-items:center}
+header{height:104px;border-bottom:1px solid var(--rule);padding-bottom:21px;margin-bottom:26px}
+label{letter-spacing:3px;font-size:16px;color:var(--tan)}
+h1{font:700 41px/1.32 SimSun,serif;margin:4px 0 0;letter-spacing:2px}
+strong{font:400 23px "Microsoft YaHei";color:var(--tan);letter-spacing:2px}
+footer{position:absolute;left:60px;right:60px;height:51px;bottom:14px;font:15px "Microsoft YaHei";color:#647168;border-top:1px solid var(--rule);letter-spacing:1px}img{display:block;max-width:100%}
+p{margin:6px 0 0}b,h3{font-size:19px;color:var(--tan);font-weight:600}
+section{margin-bottom:23px}a{color:inherit;text-underline-offset:4px}
+.cover{padding:0;display:grid;grid-template-columns:935px 1fr;background:#17342b;color:#fbf6ea}
+.cover img{width:935px;height:1000px;object-fit:cover;object-position:67% center}
+.cover>div{padding:103px 0 0 68px}.cover label{color:#d5be93;font-size:22px}
+.cover h1{font:700 102px/1.22 SimSun;letter-spacing:10px;margin:132px 0 38px}
+.cover p{font:22px/1.78 SimSun}.cover hr{width:70px;border:0;border-top:2px solid #cdb489;margin:50px 0}.cover small{position:absolute;bottom:80px;color:#d5be93;letter-spacing:1px}
+.statement,.materials,.light,.endgrid,.tables,.annot,.dims,.pocket{display:grid;align-items:center;gap:46px;height:734px;grid-template-columns:817px auto}
+.statement img,.endgrid img{width:100%;max-height:735px;object-fit:contain}
+.sw{margin-top:34px;font-size:14px}.sw i{height:34px;display:block;margin-bottom:7px}
+.refs{display:grid;grid-template-columns:repeat(3,1fr);gap:25px 43px}.refs img{object-fit:contain;width:100%;height:223px;background:#ebe5da}.refs h3{margin:8px 0 0;font-size:17px}.refs p{margin:2px 0 0;font-size:16px;line-height:1.53}.credit{position:absolute;bottom:82px;color:#6f716b;font-size:15px}
+.materials{grid-template-columns:367px 445px auto;gap:21px}.materials img{width:100%;height:678px;object-fit:cover}.materials>div{padding-left:15px}
+.materials section{margin-bottom:17px}.materials .sw{margin-top:25px}
+.pair{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+figure{position:relative;margin:0;display:flex;align-items:center;justify-content:center;background:#eee9de;height:479px}
+figure img{width:100%;height:100%;object-fit:contain;position:absolute;inset:0}figcaption{position:absolute;bottom:0;left:0;background:#19392fee;color:#fff6db;padding:6px 18px;font-size:15px;letter-spacing:4px}
+.five{display:grid;grid-template-columns:repeat(5,1fr);gap:25px;margin-top:33px}.five section{border-top:1px solid var(--rule);padding-top:15px}.five p{font-size:17px;line-height:1.68}
+.annot{grid-template-columns:1000px auto;gap:30px}.annot img{width:100%}
+.pocket{grid-template-columns:710px auto}.pocket svg{width:100%;height:auto;margin-bottom:28px}.pocket img{max-height:520px;margin:0 auto 24px}
+.light{grid-template-columns:880px auto}.light svg{width:100%}.light section{margin-bottom:14px}
+.tables{grid-template-columns:1.1fr 1fr;gap:42px;align-items:start;padding-top:22px}.tables section{margin-top:31px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{text-align:left;white-space:nowrap;border-bottom:1px solid var(--rule);padding:10px 7px;font-size:16px}th{background:#e6e6d9;color:var(--ink)}
+.dims{grid-template-columns:872px auto}.dims td,.dims th{font-size:15.5px;padding:4px 7px}.dims section{margin-bottom:16px}
+.closeup figure{height:666px}.caption{font-size:21px;letter-spacing:1px;padding-top:22px}
+.endgrid{grid-template-columns:705px auto}.endgrid section{margin-bottom:23px}.endgrid p{font-size:17px}
+@media screen{article{margin:18px auto;box-shadow:0 2px 15px #0002}}
