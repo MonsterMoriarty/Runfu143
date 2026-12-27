@@ -1,0 +1,8 @@
+exec(open('v3/blend3.py',encoding='utf8').read().split('for o in sc.objects:')[0])
+o=next(o for o in sc.objects if o.name.startswith('W01'))
+bm=bmesh.new();bm.from_mesh(o.data)
+print(len(bm.verts),len(bm.faces))
+bmesh.ops.remove_doubles(bm,verts=list(bm.verts),dist=.000001);bm.normal_update()
+print(len(bm.verts),len(bm.faces),[(e.is_manifold,round(e.calc_face_angle(0),4),e.seam) for e in bm.edges])
+bmesh.ops.dissolve_limit(bm,angle_limit=.0005,verts=list(bm.verts),edges=list(bm.edges),delimit={'MATERIAL'})
+print(len(bm.verts),len(bm.faces))

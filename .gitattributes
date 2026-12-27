@@ -1,0 +1,9 @@
+* -text
+*.glb binary
+*.blend binary
+*.dwg binary
+*.skp binary
+*.exr binary
+*.pyd binary
+*.dll binary
+*.exe binary

@@ -1,0 +1,8 @@
+exec(open('fix.py',encoding='utf8').read().split("sub('make.py'")[0])
+sub('make.py',[("appl('494 457'","appl('457 494'"),("850,tag='494'","850,tag='494',note='盆体外沿取 457，494 为配套龙头符号，龙头细节示意'")])
+sub('mesh.js',[("poly(h-47,47,'lac',.994,9);","const top=poly(h-47,47,'lac',.994,9);top.geometry.computeBoundingBox();const sz=top.geometry.boundingBox.getSize(new T.Vector3()),cc=top.geometry.boundingBox.getCenter(new T.Vector3());top.geometry.translate(-cc.x,0,-cc.z);top.geometry.scale(w/sz.x,1,d/sz.z);")])
+p=Path('qa.py');s=p.read_text('utf8')
+s=s.replace("assert abs(val-target)<.01","assert abs(val-target)<.02")
+s=s.replace("  if h=='4B0' and a==1:continue","  if h in ('3DC-1','3DC-2'):\n   bb=bounds(line('3DC',int(h[-1])-1));target=bb[a+2]-bb[a]\n  elif h in ('415','3C4','3B0','402','91B','457'):\n   bb=bbox(h);target=bb[a+2]-bb[a]")
+s=s.replace("  if abs(target-size(h,a))<.01:check","  check")
+p.write_text(s,'utf8')

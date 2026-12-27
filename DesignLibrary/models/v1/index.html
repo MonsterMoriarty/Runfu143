@@ -1,0 +1,39 @@
+<!doctype html><html lang="zh"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>润府 143 · 模型对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f3ee;color:#382f27;font:15px/1.6 "Microsoft YaHei",sans-serif}main{max-width:1530px;margin:auto;padding:2vw 4vw}header,nav,.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}b{font:600 23px Georgia;letter-spacing:3px}a,button{font:inherit;color:inherit;cursor:pointer;border:1px solid #d6cfc4;padding:6px 14px;border-radius:6px;text-decoration:none;background:none}nav{margin:18px 0}button.on,.dark,button:hover,a:hover{background:#432e24;color:white}section{display:grid;grid-template-columns:35% 1fr;gap:12px}.view,figure{height:55vh;min-height:350px;background:#e6e2da;position:relative;overflow:hidden;margin:0}figure{background:#2a2520}figure img{height:100%;width:100%;object-fit:contain;cursor:zoom-in}canvas{display:block;touch-action:none;cursor:grab}span{position:absolute;top:12px;left:12px;background:#fffdf2de;border-radius:5px;padding:3px 10px;font-size:13px;pointer-events:none}.row{margin:12px 0;gap:8px}.row button{font-size:13px;padding:5px 10px}h2{font:600 24px Georgia,serif;margin:6px 0}small{color:#72604d}p{margin:4px 0}#info{border-top:1px solid #d4c9be;padding-top:9px}#info a{float:right;margin:6px}#bottom{font-size:13px;color:#796654;margin-top:16px} @media(max-width:800px){section{display:block}.view{height:44vh;min-height:300px}figure{height:27vh;min-height:180px}nav button{padding:5px;font-size:13px}#info a{float:none;display:inline-block}}
+</style>
+<main><header><b>RUNFU 143　/　01</b><a href="dimensions.json">尺寸数据</a></header><nav id="tabs"></nav>
+<section style="grid-template-columns:1fr"><div><div class=view id=stage><span>三维估模　/　拖动旋转 · 滚轮缩放</span></div><div class=row id=controls><button onclick="pose(.52,.22)">斜视</button><button onclick="pose(0,0)">正面</button><button onclick="pose(1.57,0)">侧面</button><button onclick="pose(3.14,0)">背面</button><button onclick="pose(0,1.56)">俯视</button><button id=spin>自动旋转</button></div></div></section>
+<div id=info></div><p id=bottom>尺寸单位为毫米，顺序为宽 × 深 × 高。区间为预留的估算偏差，不能作为下料或设备安装依据。纹理取自原图局部并镜像铺展，灯光为预览示意。<a target=_blank href="https://www.jintangjiang.cn/v_detail-59520.html">案例资料 ↗</a></p></main>
+<script src="engine.js"></script><script src="form.js"></script><script src="data.js"></script>
+<script>
+const T=THREE,$=x=>document.getElementById(x),stage=$('stage'),renderer=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true}),scene=new T.Scene(),cam=new T.PerspectiveCamera(33,1,1,60000)
+renderer.setPixelRatio(Math.min(2,devicePixelRatio));renderer.shadowMap.enabled=true;renderer.shadowMap.type=T.PCFSoftShadowMap;stage.append(renderer.domElement)
+scene.background=new T.Color(0xedeae4);scene.add(new T.HemisphereLight(0xfff9f1,0xdacabe,1.6))
+let sun=new T.DirectionalLight(0xfff5e8,2.35);sun.position.set(2000,3900,2700);sun.castShadow=true;Object.assign(sun.shadow.camera,{left:-2300,right:2300,top:3100,bottom:-1900,near:5,far:10000});sun.shadow.mapSize.set(2048,2048);sun.shadow.bias=-.00015;sun.shadow.normalBias=1.6;scene.add(sun)
+let fill=new T.DirectionalLight(0xe2ebff,1.25);fill.position.set(-4,2,-3);scene.add(fill)
+let floor=new T.Mesh(new T.PlaneGeometry(25000,25000),new T.ShadowMaterial({opacity:.18}));floor.rotation.x=-Math.PI/2;floor.position.y=-1;floor.receiveShadow=true;scene.add(floor)
+let group=new T.Group();scene.add(group)
+let x=.55,y=.21,zoom=1,run=false,drag=null,target,extent,dirty=true,idx=0
+function pose(a,b){x=a;y=b;zoom=1;run=false;dirty=true;$('spin').className=''}
+function size(){let w=stage.clientWidth,h=stage.clientHeight;renderer.setSize(w,h);cam.aspect=w/h;cam.updateProjectionMatrix();dirty=true}
+new ResizeObserver(size).observe(stage);size()
+function render(){if(run){x+=.007;dirty=true}if(dirty){let d=extent*2.48/zoom/Math.min(idx===2?1:1,cam.aspect)*(idx===2?Math.max(1,1.42/Math.max(1,cam.aspect)):1);cam.position.set(d*Math.sin(x)*Math.cos(y),target+d*Math.sin(y),d*Math.cos(x)*Math.cos(y));cam.lookAt(0,target,0);renderer.render(scene,cam);dirty=false}requestAnimationFrame(render)}
+stage.onpointerdown=e=>{stage.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY];run=false;$('spin').className=''}
+stage.onpointermove=e=>{if(!drag)return;x-=(e.clientX-drag[0])*.01;y=Math.max(-1.55,Math.min(1.56,y+(e.clientY-drag[1])*.01));drag=[e.clientX,e.clientY];dirty=true}
+stage.onlostpointercapture=()=>drag=null;stage.onwheel=e=>{e.preventDefault();zoom=Math.max(.45,Math.min(3,zoom*Math.exp(-e.deltaY*.001)));dirty=true}
+$('spin').onclick=()=>{run=!run;$('spin').className=run?'on':''}
+function select(i){
+idx=i;let a=models[i];location.hash=a.id;$('tabs').innerHTML=models.map((a,k)=>'<button onclick="select('+k+')" class="'+(i===k?'on':'')+'">'+a.name+'</button>').join('')
+$('info').innerHTML='<a class=dark href="'+a.id+'.skp" download>下载 SKP ↓</a><a href="'+a.id+'.glb" download>GLB ↓</a><h2>'+a.mm.join(' × ')+' mm</h2><small>估算偏差 '+a.notes[2]+'　·　'+a.groups+' 个可编辑分组</small><p>'+a.notes[0]+'</p><p>'+a.notes[1]+'</p>'
+group.children.forEach(o=>{o.geometry?.dispose();o.material?.map?.dispose();o.material?.dispose()});group.clear()
+for(let {g,m,n} of furniture(T,a.num).parts){
+let mat=new T.MeshStandardMaterial({color:palette[m],roughness:m==='黑漆'?.27:.62,side:T.DoubleSide})
+if(maps[m]){mat.map=new T.TextureLoader().load(maps[m],()=>dirty=true);mat.map.colorSpace=T.SRGBColorSpace;mat.map.wrapS=mat.map.wrapT=T.RepeatWrapping}
+if(m==='灯芯'||m==='火光'){mat.emissive.set(palette[m]);mat.emissiveIntensity=1.4}
+let mesh=new T.Mesh(g,mat);mesh.castShadow=mesh.receiveShadow=true;group.add(mesh)}
+if(a.num===3)for(let h of [1090,1640,2190])for(let xx of [-360,-120,120,360]){let light=new T.PointLight(0xffc689,96000,470,2);light.position.set(xx,h-62,29);group.add(light)}
+target=a.mm[2]/2;extent=Math.max(...a.mm)*(a.num===4?.72:a.num===3?.94:1);pose(a.num===3?.31:a.num===4?.38:a.num===6?2.54:.60,a.num===3?.08:.23)}
+select(Math.max(0,models.findIndex(a=>a.id===location.hash.slice(1))));render()
+</script></html>
+
